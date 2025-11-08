@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+
+        <listener class-name="api.utilities.ExtentReportsManager">
+
+        </listener>
+    </listeners>
+    <test verbose="2" preserve-order="true" name="C:/Users/pc/IdeaProjects/petstoreautomation">
+        <classes>
+<!--            <class name="api.test.DDTests">-->
+<!--                <methods>-->
+<!--                    <include name="testpostuser"/>-->
+<!--                    <include name="testdeleteUserByName"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+            <!--<class name="api.test.UserTests">-->
+            <class name="api.test.UserTests2">
+
+                <methods>
+                    <include name="testPostUser"/>
+                    <include name="testGetUserByName"/>
+                    <include name="testupdateUserByName"/>
+                    <include name="testdeleteUserByName"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

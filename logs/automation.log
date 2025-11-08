@@ -1,0 +1,8 @@
+2025-11-02 14:54:38.778 [main] INFO  api.test.UserTests2 - ****** Creating User
+2025-11-02 14:54:42.276 [main] INFO  api.test.UserTests2 - ********** User is created
+2025-11-02 14:54:42.298 [main] INFO  api.test.UserTests2 - ******* Getting user info
+2025-11-02 14:54:43.806 [main] INFO  api.test.UserTests2 - ******** User info is displayed
+2025-11-02 14:54:43.838 [main] INFO  api.test.UserTests2 - ********Updating User
+2025-11-02 14:54:46.973 [main] INFO  api.test.UserTests2 - ****** User is updated
+2025-11-02 14:54:46.994 [main] INFO  api.test.UserTests2 - ********* Deleting User
+2025-11-02 14:54:48.446 [main] INFO  api.test.UserTests2 - ********** User is deleted
